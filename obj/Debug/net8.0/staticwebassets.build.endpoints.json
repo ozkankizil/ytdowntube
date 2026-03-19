@@ -1,0 +1,1318 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17141"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 16:05:41 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.irz9gy13br.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17141"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 16:05:41 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "irz9gy13br"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/001_Norman fucking Rockwell.71fer7xx5v.mp3",
+      "AssetFile": "downloads/001_Norman fucking Rockwell.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6643953"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZfW+048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "71fer7xx5v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZfW+048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i+0="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/001_Norman fucking Rockwell.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/001_Norman fucking Rockwell.mp3",
+      "AssetFile": "downloads/001_Norman fucking Rockwell.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6643953"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZfW+048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i+0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:36 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZfW+048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i+0="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/002_Mariners Apartment Complex.e6i4dfxbts.mp3",
+      "AssetFile": "downloads/002_Mariners Apartment Complex.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6600980"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+jHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:42 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e6i4dfxbts"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+jHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/002_Mariners Apartment Complex.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/002_Mariners Apartment Complex.mp3",
+      "AssetFile": "downloads/002_Mariners Apartment Complex.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6600980"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+jHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:42 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+jHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/003_Venice Bitch.mp3",
+      "AssetFile": "downloads/003_Venice Bitch.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14522242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:48 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/003_Venice Bitch.nsq4w5003m.mp3",
+      "AssetFile": "downloads/003_Venice Bitch.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14522242"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:40:48 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nsq4w5003m"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/003_Venice Bitch.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/004_Love song.53dxjv99zz.mp3",
+      "AssetFile": "downloads/004_Love song.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6173199"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f6DQvDVh/MXukLdAT+4Jj8LzUWmfEtD2PvwJh0TpRtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:00 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "53dxjv99zz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f6DQvDVh/MXukLdAT+4Jj8LzUWmfEtD2PvwJh0TpRtA="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/004_Love song.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/004_Love song.mp3",
+      "AssetFile": "downloads/004_Love song.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6173199"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f6DQvDVh/MXukLdAT+4Jj8LzUWmfEtD2PvwJh0TpRtA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:00 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f6DQvDVh/MXukLdAT+4Jj8LzUWmfEtD2PvwJh0TpRtA="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/005_Cinnamon Girl.mp3",
+      "AssetFile": "downloads/005_Cinnamon Girl.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7885667"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/005_Cinnamon Girl.wrxnpt27hg.mp3",
+      "AssetFile": "downloads/005_Cinnamon Girl.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7885667"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:05 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wrxnpt27hg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/005_Cinnamon Girl.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/006_How to disappear.mp3",
+      "AssetFile": "downloads/006_How to disappear.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6142870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SQtP4u1CnfBGp47N9e46nB4SIuA+jRpsqRIajxj5LVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SQtP4u1CnfBGp47N9e46nB4SIuA+jRpsqRIajxj5LVk="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/006_How to disappear.pg72xus7rf.mp3",
+      "AssetFile": "downloads/006_How to disappear.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6142870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SQtP4u1CnfBGp47N9e46nB4SIuA+jRpsqRIajxj5LVk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pg72xus7rf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SQtP4u1CnfBGp47N9e46nB4SIuA+jRpsqRIajxj5LVk="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/006_How to disappear.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/007_California.iw45rygumc.mp3",
+      "AssetFile": "downloads/007_California.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8010888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EutjZ7R7+vASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "iw45rygumc"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EutjZ7R7+vASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/007_California.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/007_California.mp3",
+      "AssetFile": "downloads/007_California.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8010888"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EutjZ7R7+vASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EutjZ7R7+vASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/008_The Next Best American Record.jh7uef1q6z.mp3",
+      "AssetFile": "downloads/008_The Next Best American Record.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9054375"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:24 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jh7uef1q6z"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/008_The Next Best American Record.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/008_The Next Best American Record.mp3",
+      "AssetFile": "downloads/008_The Next Best American Record.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9054375"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:24 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/009_The greatest.3cf44hbxdx.mp3",
+      "AssetFile": "downloads/009_The greatest.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7878338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o36LPFKrKitQJsxNL+KxneQD28WzmpPpZoOc4KY9fRc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:33 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3cf44hbxdx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-o36LPFKrKitQJsxNL+KxneQD28WzmpPpZoOc4KY9fRc="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/009_The greatest.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/009_The greatest.mp3",
+      "AssetFile": "downloads/009_The greatest.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7878338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"o36LPFKrKitQJsxNL+KxneQD28WzmpPpZoOc4KY9fRc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:33 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-o36LPFKrKitQJsxNL+KxneQD28WzmpPpZoOc4KY9fRc="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/010_Bartender.mp3",
+      "AssetFile": "downloads/010_Bartender.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6991367"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I48FdNFwxmGHr6WyKCgurB2Z0O+Rc80vIQ7yYLaDCFE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:40 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-I48FdNFwxmGHr6WyKCgurB2Z0O+Rc80vIQ7yYLaDCFE="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/010_Bartender.pdr18y6k75.mp3",
+      "AssetFile": "downloads/010_Bartender.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6991367"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I48FdNFwxmGHr6WyKCgurB2Z0O+Rc80vIQ7yYLaDCFE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:40 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pdr18y6k75"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-I48FdNFwxmGHr6WyKCgurB2Z0O+Rc80vIQ7yYLaDCFE="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/010_Bartender.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/011_Happiness is a butterfly.236ouokj6j.mp3",
+      "AssetFile": "downloads/011_Happiness is a butterfly.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7209146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:46 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "236ouokj6j"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/011_Happiness is a butterfly.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "downloads/011_Happiness is a butterfly.mp3",
+      "AssetFile": "downloads/011_Happiness is a butterfly.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7209146"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:46 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3",
+      "AssetFile": "downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8456963"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU="
+        }
+      ]
+    },
+    {
+      "Route": "downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.vwx0g7o1o7.mp3",
+      "AssetFile": "downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8456963"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 17 Mar 2026 08:41:52 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vwx0g7o1o7"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU="
+        },
+        {
+          "Name": "label",
+          "Value": "downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "js/site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YDtDSQL9k0iVZBDFc38fAycgxNs+IHlpbs4wj4OAr3I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 12:59:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YDtDSQL9k0iVZBDFc38fAycgxNs+IHlpbs4wj4OAr3I="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.s9kkhk65ca.js",
+      "AssetFile": "js/site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "145"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YDtDSQL9k0iVZBDFc38fAycgxNs+IHlpbs4wj4OAr3I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 12:59:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s9kkhk65ca"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YDtDSQL9k0iVZBDFc38fAycgxNs+IHlpbs4wj4OAr3I="
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        }
+      ]
+    },
+    {
+      "Route": "tools/ffmpeg.e2t2givmtk.exe",
+      "AssetFile": "tools/ffmpeg.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99264000"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 20 Nov 2025 05:44:40 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e2t2givmtk"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0="
+        },
+        {
+          "Name": "label",
+          "Value": "tools/ffmpeg.exe"
+        }
+      ]
+    },
+    {
+      "Route": "tools/ffmpeg.exe",
+      "AssetFile": "tools/ffmpeg.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "99264000"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 20 Nov 2025 05:44:40 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0="
+        }
+      ]
+    },
+    {
+      "Route": "tools/yt-dlp.22ov76kgww.exe",
+      "AssetFile": "tools/yt-dlp.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18440025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 13:13:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "22ov76kgww"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4="
+        },
+        {
+          "Name": "label",
+          "Value": "tools/yt-dlp.exe"
+        }
+      ]
+    },
+    {
+      "Route": "tools/yt-dlp.exe",
+      "AssetFile": "tools/yt-dlp.exe",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18440025"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.microsoft.portable-executable"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 16 Mar 2026 13:13:39 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4="
+        }
+      ]
+    }
+  ]
+}

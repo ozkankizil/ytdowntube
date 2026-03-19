@@ -1,0 +1,544 @@
+@{
+    ViewData["Title"] = "İndir";
+}
+
+<div class="page-wrap">
+
+    <!-- ── URL Girişi ── -->
+    <section class="url-section">
+        <div class="url-label">YouTube veya YouTube Music linki yapıştır. Video veya liste olabilir, gizli listeler gözükmez.</div>
+        <div class="url-row">
+            <input type="text"
+                   id="urlInput"
+                   class="url-input"
+                   placeholder="https://www.youtube.com/watch?v=..."
+                   autocomplete="off"
+                   spellcheck="false" />
+            <button id="fetchBtn" class="btn-fetch">
+                <span class="btn-text">Getir</span>
+                <span class="btn-loader" hidden>
+                    <span class="spin"></span>
+                </span>
+            </button>
+        </div>
+        <div id="urlError" class="error-msg" hidden></div>
+    </section>
+
+    <!-- ── Video Önizleme ── -->
+    <section id="previewSection" class="preview-section" hidden>
+        <div class="preview-card">
+            <div class="preview-thumb-wrap">
+                <img id="previewThumb" src="" alt="Thumbnail" class="preview-thumb" />
+                <span id="previewDuration" class="preview-duration"></span>
+            </div>
+            <div class="preview-meta">
+                <div id="previewBadge" class="preview-badge"></div>
+                <h2 id="previewTitle" class="preview-title"></h2>
+                <div id="previewAuthor" class="preview-author"></div>
+                <div id="previewVideoCount" class="preview-count" hidden></div>
+            </div>
+        </div>
+
+        <!-- Playlist video listesi -->
+        <div id="playlistPanel" class="playlist-panel" hidden>
+            <div class="playlist-header">
+                <span id="playlistCountLabel"></span>
+                <button class="btn-toggle-list" id="toggleListBtn">Listeyi göster ▾</button>
+            </div>
+            <div id="playlistList" class="playlist-list" hidden></div>
+        </div>
+    </section>
+
+    <!-- ── Özelleştirme Seçenekleri ── -->
+    <section id="optionsSection" class="options-section" hidden>
+        <h3 class="options-title">İndirme Seçenekleri</h3>
+
+        <!-- Format -->
+        <div class="option-group">
+            <label class="option-label">Format</label>
+            <div class="seg-ctrl" id="formatCtrl">
+                <button class="seg-btn active" data-val="mp3">MP3</button>
+                <button class="seg-btn" data-val="mp4">MP4</button>
+                <button class="seg-btn" data-val="m4a">M4A</button>
+                <button class="seg-btn" data-val="flac">FLAC</button>
+                <button class="seg-btn" data-val="webm">WebM</button>
+                <button class="seg-btn" data-val="opus">Opus</button>
+            </div>
+        </div>
+
+        <!-- Kalite (format'a göre değişir) -->
+        <div class="option-group" id="audioQualityGroup">
+            <label class="option-label">Ses Kalitesi</label>
+            <div class="seg-ctrl" id="audioQualityCtrl">
+                <button class="seg-btn" data-val="128">128 kbps</button>
+                <button class="seg-btn active" data-val="192">192 kbps</button>
+                <button class="seg-btn" data-val="320">320 kbps</button>
+            </div>
+        </div>
+
+        <div class="option-group" id="videoQualityGroup" hidden>
+            <label class="option-label">Video Kalitesi</label>
+            <div class="seg-ctrl" id="videoQualityCtrl">
+                <button class="seg-btn" data-val="360">360p</button>
+                <button class="seg-btn" data-val="480">480p</button>
+                <button class="seg-btn active" data-val="720">720p HD</button>
+                <button class="seg-btn" data-val="1080">1080p FHD</button>
+                <button class="seg-btn" data-val="best">En İyi</button>
+            </div>
+        </div>
+
+        <!-- Ekstra seçenekler -->
+        <div class="option-group" id="audioExtrasGroup">
+            <label class="option-label">Ekstralar</label>
+            <div class="extras-row">
+                <label class="check-item">
+                    <input type="checkbox" id="chkThumbnail" checked />
+                    <span class="check-label">Kapak resmi göm</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox" id="chkMetadata" checked />
+                    <span class="check-label">Metadata göm</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Playlist aralığı -->
+        <div class="option-group" id="playlistRangeGroup" hidden>
+            <label class="option-label">Playlist Aralığı</label>
+            <div class="range-row">
+                <input type="number" id="rangeFrom" class="range-input" placeholder="Başlangıç" min="1" value="1" />
+                <span class="range-sep">→</span>
+                <input type="number" id="rangeTo" class="range-input" placeholder="Bitiş" min="1" />
+                <span id="rangeHint" class="range-hint"></span>
+            </div>
+            <div class="range-note">Boş bırakırsanız tüm liste indirilir.</div>
+        </div>
+
+        <!-- İndir butonu -->
+        <div class="download-action">
+            <button id="downloadBtn" class="btn-download">
+                <span class="dl-icon">↓</span>
+                <span id="dlBtnText">İndir</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ── Progress ── -->
+    <section id="progressSection" class="progress-section" hidden>
+        <div class="progress-card">
+            <div class="prog-header">
+                <span id="progStatusText">Hazırlanıyor...</span>
+                <span id="progPercent" class="prog-percent">0%</span>
+            </div>
+            <div class="prog-bar-wrap">
+                <div id="progBar" class="prog-bar" style="width:0%"></div>
+            </div>
+            <div id="progFile" class="prog-file"></div>
+            <div id="progPlaylistInfo" class="prog-playlist-info" hidden></div>
+        </div>
+    </section>
+
+    <!-- ── Tamamlandı ── -->
+    <section id="doneSection" class="done-section" hidden>
+        <div class="done-card" id="doneCard">
+            <div class="done-icon">✓</div>
+            <div class="done-text">
+                <strong id="doneFileName"></strong>
+                <span> hazır!</span>
+            </div>
+            <a id="doneLink" href="#" class="btn-save" download>Kaydet</a>
+            <button id="newDownloadBtn" class="btn-new">Yeni İndirme</button>
+        </div>
+    </section>
+
+    <!-- ── Hata ── -->
+    <section id="errorSection" class="error-section" hidden>
+        <div class="error-card">
+            <div class="error-icon">✕</div>
+            <div id="errorText" class="error-text"></div>
+            <button id="retryBtn" class="btn-retry">Tekrar Dene</button>
+        </div>
+    </section>
+
+</div>
+
+@section Scripts {
+<script>
+// Tüm uygulama mantığı burada
+(function () {
+    'use strict';
+
+    // ─── State ────────────────────────────────────────────────────────────────
+    let state = {
+        videoInfo: null,
+        jobId: null,
+        pollTimer: null,
+        format: 'mp3',
+        audioQuality: '192',
+        videoQuality: '720'
+    };
+
+    // ─── Elementler ──────────────────────────────────────────────────────────
+    const $ = id => document.getElementById(id);
+    const urlInput       = $('urlInput');
+    const fetchBtn       = $('fetchBtn');
+    const urlError       = $('urlError');
+    const previewSection = $('previewSection');
+    const optionsSection = $('optionsSection');
+    const progressSection= $('progressSection');
+    const doneSection    = $('doneSection');
+    const errorSection   = $('errorSection');
+
+    // ─── URL Girişi: Enter tuşu ───────────────────────────────────────────────
+    urlInput.addEventListener('keydown', e => {
+        if (e.key === 'Enter') fetchInfo();
+    });
+
+    fetchBtn.addEventListener('click', fetchInfo);
+
+    // ─── Video Bilgisi Getir ──────────────────────────────────────────────────
+    async function fetchInfo() {
+        const url = urlInput.value.trim();
+        if (!url) { showUrlError('Lütfen bir URL giriniz.'); return; }
+
+        setFetchLoading(true);
+        hideUrlError();
+        hide(previewSection);
+        hide(optionsSection);
+        hide(progressSection);
+        hide(doneSection);
+        hide(errorSection);
+
+        try {
+            const res = await fetch('/Home/FetchInfo', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ url })
+            });
+            const data = await res.json();
+
+            if (!data.success) {
+                showUrlError(data.error || 'Bir hata oluştu.');
+                return;
+            }
+
+            state.videoInfo = data;
+            renderPreview(data);
+            show(previewSection);
+            show(optionsSection);
+
+        } catch (err) {
+            showUrlError('Sunucu bağlantı hatası: ' + err.message);
+        } finally {
+            setFetchLoading(false);
+        }
+    }
+
+    // ─── Önizleme Render ──────────────────────────────────────────────────────
+    function renderPreview(info) {
+        $('previewThumb').src = info.thumbnail || '/img/placeholder.png';
+        $('previewTitle').textContent = info.title;
+        $('previewAuthor').textContent = info.author;
+        $('previewDuration').textContent = info.isPlaylist ? '' : info.duration;
+
+        const badge = $('previewBadge');
+        if (info.isPlaylist) {
+            badge.textContent = '▶ Playlist';
+            badge.className = 'preview-badge badge-playlist';
+            $('previewVideoCount').textContent = info.videoCount + ' video';
+            show($('previewVideoCount'));
+        } else {
+            badge.textContent = '▶ Video';
+            badge.className = 'preview-badge badge-video';
+            hide($('previewVideoCount'));
+        }
+
+        // Playlist paneli
+        if (info.isPlaylist && info.entries && info.entries.length > 0) {
+            $('playlistCountLabel').textContent = info.videoCount + ' video bulundu';
+            $('rangeHint').textContent = '(max: ' + info.videoCount + ')';
+            $('rangeTo').value = info.videoCount;
+            renderPlaylistList(info.entries);
+            show($('playlistPanel'));
+            show($('playlistRangeGroup'));
+        } else {
+            hide($('playlistPanel'));
+            hide($('playlistRangeGroup'));
+        }
+    }
+
+    function renderPlaylistList(entries) {
+        const list = $('playlistList');
+        list.innerHTML = entries.map(e =>
+            `<div class="playlist-item">
+                <span class="pl-index">${e.index}</span>
+                <span class="pl-title">${escHtml(e.title)}</span>
+                <span class="pl-dur">${e.duration}</span>
+            </div>`
+        ).join('');
+    }
+
+    // Toggle playlist listesi
+    $('toggleListBtn').addEventListener('click', function () {
+        const list = $('playlistList');
+        if (list.hidden) {
+            show(list);
+            this.textContent = 'Listeyi gizle ▴';
+        } else {
+            hide(list);
+            this.textContent = 'Listeyi göster ▾';
+        }
+    });
+
+    // ─── Format / Kalite Segmentler ──────────────────────────────────────────
+    function setupSegCtrl(ctrlId, onChange) {
+        const ctrl = $(ctrlId);
+        ctrl.addEventListener('click', e => {
+            const btn = e.target.closest('.seg-btn');
+            if (!btn) return;
+            ctrl.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            onChange(btn.dataset.val);
+        });
+    }
+
+    setupSegCtrl('formatCtrl', val => {
+        state.format = val;
+        const isAudio = ['mp3','m4a','flac','opus'].includes(val);
+        $('audioQualityGroup').hidden = !isAudio;
+        $('videoQualityGroup').hidden = isAudio;
+        $('audioExtrasGroup').hidden = !isAudio;
+        updateDownloadBtnText();
+    });
+
+    setupSegCtrl('audioQualityCtrl', val => { state.audioQuality = val; });
+    setupSegCtrl('videoQualityCtrl', val => { state.videoQuality = val; });
+
+    function updateDownloadBtnText() {
+        const isAudio = ['mp3','m4a','flac','opus'].includes(state.format);
+        $('dlBtnText').textContent = isAudio ? 'MP3 olarak indir' : 'Video olarak indir';
+    }
+
+    // ─── İndirme Başlat ──────────────────────────────────────────────────────
+    $('downloadBtn').addEventListener('click', startDownload);
+
+    async function startDownload() {
+        if (!state.videoInfo) return;
+
+        const isAudio = ['mp3','m4a','flac','opus'].includes(state.format);
+        const isPlaylist = state.videoInfo.isPlaylist;
+
+        const req = {
+            url: state.videoInfo.url,
+            format: state.format,
+            quality: isAudio ? state.audioQuality : state.videoQuality,
+            isPlaylist: isPlaylist,
+            playlistRange: isPlaylist ? buildRange() : null,
+            embedThumbnail: $('chkThumbnail').checked,
+            embedMetadata: $('chkMetadata').checked,
+            mergeAV: true
+        };
+
+        show(progressSection);
+        hide(optionsSection);
+        hide(doneSection);
+        hide(errorSection);
+        setProgress(0, 'Başlatılıyor...');
+
+        try {
+            const res = await fetch('/Download/Start', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(req)
+            });
+            const data = await res.json();
+
+            if (!data.success) {
+                showError(data.error || 'İndirme başlatılamadı.');
+                return;
+            }
+
+            state.jobId = data.jobId;
+            startPolling(state.jobId);
+
+        } catch (err) {
+            showError('Sunucu hatası: ' + err.message);
+        }
+    }
+
+    function buildRange() {
+        const from = $('rangeFrom').value || '1';
+        const to = $('rangeTo').value || '';
+        if (!to) return null;
+        return from + ':' + to;
+    }
+
+    // ─── Polling ─────────────────────────────────────────────────────────────
+    function startPolling(jobId) {
+        clearInterval(state.pollTimer);
+        state.pollTimer = setInterval(() => pollStatus(jobId), 800);
+    }
+
+    async function pollStatus(jobId) {
+        try {
+            const res = await fetch('/Download/Status?jobId=' + jobId);
+            const data = await res.json();
+
+            if (!data.success) {
+                stopPolling();
+                showError('Durum sorgulanamadı.');
+                return;
+            }
+
+            updateProgress(data);
+
+            if (data.status === 'done') {
+                stopPolling();
+                showDone(data);
+            } else if (data.status === 'error') {
+                stopPolling();
+                showError(data.errorMessage || 'Bilinmeyen hata.');
+            }
+        } catch (err) {
+            stopPolling();
+            showError('Bağlantı hatası.');
+        }
+    }
+
+    function stopPolling() {
+        clearInterval(state.pollTimer);
+        state.pollTimer = null;
+    }
+
+    function updateProgress(data) {
+        const statusMap = {
+            pending: 'Hazırlanıyor...',
+            downloading: 'İndiriliyor...',
+            converting: 'Dönüştürülüyor...',
+            done: 'Tamamlandı!'
+        };
+        const label = statusMap[data.status] || data.status;
+        setProgress(data.progress, label);
+
+        if (data.currentFile) {
+            $('progFile').textContent = data.currentFile;
+        }
+
+        if (data.totalFiles > 1) {
+            show($('progPlaylistInfo'));
+            $('progPlaylistInfo').textContent =
+                data.completedFiles + ' / ' + data.totalFiles + ' dosya';
+        }
+    }
+
+    function setProgress(pct, label) {
+        $('progBar').style.width = pct + '%';
+        $('progPercent').textContent = pct + '%';
+        $('progStatusText').textContent = label;
+    }
+
+    // ─── Tamamlandı ──────────────────────────────────────────────────────────
+    function showDone(data) {
+        hide(progressSection);
+        show(doneSection);
+
+        const isPlaylist = data.allFiles && data.allFiles.length > 1;
+
+        if (isPlaylist) {
+            // Playlist: dosya listesi göster + tümünü indir butonu
+            $('doneFileName').textContent = data.totalFiles + ' dosya indirildi';
+            $('doneLink').style.display = 'none';
+
+            // Dosya listesi oluştur
+            let listHtml = '<div class="done-file-list">';
+            data.allFiles.forEach((f, i) => {
+                listHtml += `<div class="done-file-item">
+                    <span class="done-file-idx">${i + 1}</span>
+                    <span class="done-file-name">${escHtml(f.name)}</span>
+                    <a href="${f.url}" download="${escHtml(f.name)}" class="done-file-dl">↓</a>
+                </div>`;
+            });
+            listHtml += '</div>';
+
+            // Mevcut done-file-list varsa kaldır
+            const existing = document.querySelector('.done-file-list');
+            if (existing) existing.remove();
+
+            $('doneCard').insertAdjacentHTML('beforeend', listHtml);
+
+            // Her dosyayı sırayla indir (küçük gecikmeyle)
+            data.allFiles.forEach((f, i) => {
+                setTimeout(() => {
+                    const a = document.createElement('a');
+                    a.href = f.url;
+                    a.download = f.name;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                }, i * 300);
+            });
+
+        } else {
+            // Tekli dosya
+            $('doneFileName').textContent = data.fileName || 'Dosya';
+            $('doneLink').href = data.downloadUrl;
+            $('doneLink').download = data.fileName || 'download';
+            $('doneLink').style.display = '';
+
+            const a = document.createElement('a');
+            a.href = data.downloadUrl;
+            a.download = data.fileName || 'download';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+
+        fetch('/Download/Cleanup?jobId=' + state.jobId, { method: 'POST' }).catch(() => {});
+    }
+
+    // ─── Hata ────────────────────────────────────────────────────────────────
+    function showError(msg) {
+        hide(progressSection);
+        show(errorSection);
+        $('errorText').textContent = msg;
+    }
+
+    $('retryBtn').addEventListener('click', () => {
+        hide(errorSection);
+        show(optionsSection);
+    });
+
+    $('newDownloadBtn').addEventListener('click', () => {
+        hide(doneSection);
+        hide(previewSection);
+        hide(optionsSection);
+        urlInput.value = '';
+        state.videoInfo = null;
+        state.jobId = null;
+        urlInput.focus();
+    });
+
+    // ─── Yardımcı ────────────────────────────────────────────────────────────
+    function show(el) { el.hidden = false; }
+    function hide(el) { el.hidden = true; }
+
+    function showUrlError(msg) {
+        urlError.textContent = msg;
+        urlError.hidden = false;
+    }
+    function hideUrlError() { urlError.hidden = true; }
+
+    function setFetchLoading(loading) {
+        fetchBtn.querySelector('.btn-text').hidden = loading;
+        fetchBtn.querySelector('.btn-loader').hidden = !loading;
+        fetchBtn.disabled = loading;
+        urlInput.disabled = loading;
+    }
+
+    function escHtml(str) {
+        return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+})();
+</script>
+}

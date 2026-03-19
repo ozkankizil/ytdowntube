@@ -1,0 +1,196 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/css/site.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"17141"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 16:05:41 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/css/site.irz9gy13br.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"irz9gy13br"},{"Name":"integrity","Value":"sha256-TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg="},{"Name":"label","Value":"_content/YtDownloader/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"17141"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022TsWLl1Br38RZEzi7OX6R5nmvhI6yNFIf6g4TfZSteIg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 16:05:41 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/001_Norman fucking Rockwell.71fer7xx5v.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\001_Norman fucking Rockwell.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"71fer7xx5v"},{"Name":"integrity","Value":"sha256-ZfW\u002B048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i\u002B0="},{"Name":"label","Value":"_content/YtDownloader/downloads/001_Norman fucking Rockwell.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6643953"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022ZfW\u002B048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i\u002B0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/001_Norman fucking Rockwell.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\001_Norman fucking Rockwell.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ZfW\u002B048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i\u002B0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6643953"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022ZfW\u002B048lAcHQEXiTMedliD8l1tY/lX9BtL8tPBD9i\u002B0=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:36 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/002_Mariners Apartment Complex.e6i4dfxbts.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\002_Mariners Apartment Complex.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"e6i4dfxbts"},{"Name":"integrity","Value":"sha256-\u002BjHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510="},{"Name":"label","Value":"_content/YtDownloader/downloads/002_Mariners Apartment Complex.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6600980"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022\u002BjHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/002_Mariners Apartment Complex.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\002_Mariners Apartment Complex.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-\u002BjHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6600980"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022\u002BjHFVe3FkaGChZRS/YMC7NOkBC5eKy2ouu/Wb3A2510=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/003_Venice Bitch.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\003_Venice Bitch.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"14522242"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:48 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/003_Venice Bitch.nsq4w5003m.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\003_Venice Bitch.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"nsq4w5003m"},{"Name":"integrity","Value":"sha256-WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ="},{"Name":"label","Value":"_content/YtDownloader/downloads/003_Venice Bitch.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"14522242"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022WUto6d/0a1WHRAyJYYbnUFRtOkATYBgtJyrjfyH1EoQ=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:40:48 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/004_Love song.53dxjv99zz.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\004_Love song.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"53dxjv99zz"},{"Name":"integrity","Value":"sha256-f6DQvDVh/MXukLdAT\u002B4Jj8LzUWmfEtD2PvwJh0TpRtA="},{"Name":"label","Value":"_content/YtDownloader/downloads/004_Love song.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6173199"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022f6DQvDVh/MXukLdAT\u002B4Jj8LzUWmfEtD2PvwJh0TpRtA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/004_Love song.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\004_Love song.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-f6DQvDVh/MXukLdAT\u002B4Jj8LzUWmfEtD2PvwJh0TpRtA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6173199"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022f6DQvDVh/MXukLdAT\u002B4Jj8LzUWmfEtD2PvwJh0TpRtA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/005_Cinnamon Girl.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\005_Cinnamon Girl.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7885667"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/005_Cinnamon Girl.wrxnpt27hg.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\005_Cinnamon Girl.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"wrxnpt27hg"},{"Name":"integrity","Value":"sha256-vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A="},{"Name":"label","Value":"_content/YtDownloader/downloads/005_Cinnamon Girl.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7885667"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022vDc5PRM43Rwo9GKKBoVH92pEet1RENn4oqIzLkxsg2A=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/006_How to disappear.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\006_How to disappear.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-SQtP4u1CnfBGp47N9e46nB4SIuA\u002BjRpsqRIajxj5LVk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6142870"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022SQtP4u1CnfBGp47N9e46nB4SIuA\u002BjRpsqRIajxj5LVk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/006_How to disappear.pg72xus7rf.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\006_How to disappear.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pg72xus7rf"},{"Name":"integrity","Value":"sha256-SQtP4u1CnfBGp47N9e46nB4SIuA\u002BjRpsqRIajxj5LVk="},{"Name":"label","Value":"_content/YtDownloader/downloads/006_How to disappear.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6142870"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022SQtP4u1CnfBGp47N9e46nB4SIuA\u002BjRpsqRIajxj5LVk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/007_California.iw45rygumc.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\007_California.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"iw45rygumc"},{"Name":"integrity","Value":"sha256-EutjZ7R7\u002BvASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM="},{"Name":"label","Value":"_content/YtDownloader/downloads/007_California.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8010888"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EutjZ7R7\u002BvASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/007_California.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\007_California.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EutjZ7R7\u002BvASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8010888"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EutjZ7R7\u002BvASW3RgjS7WSCo2NFxZItLEd8o6HBxVWZM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:18 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/008_The Next Best American Record.jh7uef1q6z.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\008_The Next Best American Record.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jh7uef1q6z"},{"Name":"integrity","Value":"sha256-Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q="},{"Name":"label","Value":"_content/YtDownloader/downloads/008_The Next Best American Record.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"9054375"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:24 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/008_The Next Best American Record.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\008_The Next Best American Record.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"9054375"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022Z3uvcwHQbB5Tal6ueSZk5OZ/USiKOE1e2vmQoCAEV8Q=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:24 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/009_The greatest.3cf44hbxdx.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\009_The greatest.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3cf44hbxdx"},{"Name":"integrity","Value":"sha256-o36LPFKrKitQJsxNL\u002BKxneQD28WzmpPpZoOc4KY9fRc="},{"Name":"label","Value":"_content/YtDownloader/downloads/009_The greatest.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7878338"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022o36LPFKrKitQJsxNL\u002BKxneQD28WzmpPpZoOc4KY9fRc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:33 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/009_The greatest.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\009_The greatest.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-o36LPFKrKitQJsxNL\u002BKxneQD28WzmpPpZoOc4KY9fRc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7878338"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022o36LPFKrKitQJsxNL\u002BKxneQD28WzmpPpZoOc4KY9fRc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:33 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/010_Bartender.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\010_Bartender.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-I48FdNFwxmGHr6WyKCgurB2Z0O\u002BRc80vIQ7yYLaDCFE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6991367"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022I48FdNFwxmGHr6WyKCgurB2Z0O\u002BRc80vIQ7yYLaDCFE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/010_Bartender.pdr18y6k75.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\010_Bartender.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pdr18y6k75"},{"Name":"integrity","Value":"sha256-I48FdNFwxmGHr6WyKCgurB2Z0O\u002BRc80vIQ7yYLaDCFE="},{"Name":"label","Value":"_content/YtDownloader/downloads/010_Bartender.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6991367"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022I48FdNFwxmGHr6WyKCgurB2Z0O\u002BRc80vIQ7yYLaDCFE=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/011_Happiness is a butterfly.236ouokj6j.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\011_Happiness is a butterfly.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"236ouokj6j"},{"Name":"integrity","Value":"sha256-znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk="},{"Name":"label","Value":"_content/YtDownloader/downloads/011_Happiness is a butterfly.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7209146"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:46 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/011_Happiness is a butterfly.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\011_Happiness is a butterfly.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7209146"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022znLvmR4W6VloWmvs8S20ND9vZJc679v6x7xeotUwAfk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:46 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\012_hope is a dangerous thing for a woman like me to have - but I have it.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8456963"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:52 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.vwx0g7o1o7.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\downloads\012_hope is a dangerous thing for a woman like me to have - but I have it.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vwx0g7o1o7"},{"Name":"integrity","Value":"sha256-r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU="},{"Name":"label","Value":"_content/YtDownloader/downloads/012_hope is a dangerous thing for a woman like me to have - but I have it.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8456963"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022r/cwsLYbAikAljAcZWuILNpEohSRLXTCeFBwYeqtHDU=\u0022"},{"Name":"Last-Modified","Value":"Tue, 17 Mar 2026 08:41:52 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/js/site.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-YDtDSQL9k0iVZBDFc38fAycgxNs\u002BIHlpbs4wj4OAr3I="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"145"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022YDtDSQL9k0iVZBDFc38fAycgxNs\u002BIHlpbs4wj4OAr3I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 12:59:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/js/site.s9kkhk65ca.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"s9kkhk65ca"},{"Name":"integrity","Value":"sha256-YDtDSQL9k0iVZBDFc38fAycgxNs\u002BIHlpbs4wj4OAr3I="},{"Name":"label","Value":"_content/YtDownloader/js/site.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"145"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022YDtDSQL9k0iVZBDFc38fAycgxNs\u002BIHlpbs4wj4OAr3I=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 12:59:53 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/tools/ffmpeg.e2t2givmtk.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\tools\ffmpeg.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"e2t2givmtk"},{"Name":"integrity","Value":"sha256-WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0="},{"Name":"label","Value":"_content/YtDownloader/tools/ffmpeg.exe"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"99264000"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0=\u0022"},{"Name":"Last-Modified","Value":"Thu, 20 Nov 2025 05:44:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/tools/ffmpeg.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\tools\ffmpeg.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"99264000"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022WvgqDU/iueriEblnMy6pft/FHGsyjKNbgn5z6sVg3A0=\u0022"},{"Name":"Last-Modified","Value":"Thu, 20 Nov 2025 05:44:40 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/tools/yt-dlp.22ov76kgww.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\tools\yt-dlp.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"22ov76kgww"},{"Name":"integrity","Value":"sha256-dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4="},{"Name":"label","Value":"_content/YtDownloader/tools/yt-dlp.exe"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"18440025"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 13:13:39 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/YtDownloader/tools/yt-dlp.exe">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\tools\yt-dlp.exe'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"18440025"},{"Name":"Content-Type","Value":"application/vnd.microsoft.portable-executable"},{"Name":"ETag","Value":"\u0022dvV08YeaCzLwgpzcw6rullTZJyJ/jeztdVf1SG3U4c4=\u0022"},{"Name":"Last-Modified","Value":"Mon, 16 Mar 2026 13:13:39 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

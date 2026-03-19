@@ -1,0 +1,16 @@
+wwwroot\css\site.css
+wwwroot\downloads\001_Norman fucking Rockwell.mp3
+wwwroot\downloads\002_Mariners Apartment Complex.mp3
+wwwroot\downloads\003_Venice Bitch.mp3
+wwwroot\downloads\004_Love song.mp3
+wwwroot\downloads\005_Cinnamon Girl.mp3
+wwwroot\downloads\006_How to disappear.mp3
+wwwroot\downloads\007_California.mp3
+wwwroot\downloads\008_The Next Best American Record.mp3
+wwwroot\downloads\009_The greatest.mp3
+wwwroot\downloads\010_Bartender.mp3
+wwwroot\downloads\011_Happiness is a butterfly.mp3
+wwwroot\downloads\012_hope is a dangerous thing for a woman like me to have - but I have it.mp3
+wwwroot\js\site.js
+wwwroot\tools\ffmpeg.exe
+wwwroot\tools\yt-dlp.exe

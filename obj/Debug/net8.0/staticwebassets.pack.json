@@ -1,0 +1,89 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\001_Norman fucking Rockwell.mp3",
+      "PackagePath": "staticwebassets\\downloads\\001_Norman fucking Rockwell.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\002_Mariners Apartment Complex.mp3",
+      "PackagePath": "staticwebassets\\downloads\\002_Mariners Apartment Complex.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\003_Venice Bitch.mp3",
+      "PackagePath": "staticwebassets\\downloads\\003_Venice Bitch.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\004_Love song.mp3",
+      "PackagePath": "staticwebassets\\downloads\\004_Love song.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\005_Cinnamon Girl.mp3",
+      "PackagePath": "staticwebassets\\downloads\\005_Cinnamon Girl.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\006_How to disappear.mp3",
+      "PackagePath": "staticwebassets\\downloads\\006_How to disappear.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\007_California.mp3",
+      "PackagePath": "staticwebassets\\downloads\\007_California.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\008_The Next Best American Record.mp3",
+      "PackagePath": "staticwebassets\\downloads\\008_The Next Best American Record.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\009_The greatest.mp3",
+      "PackagePath": "staticwebassets\\downloads\\009_The greatest.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\010_Bartender.mp3",
+      "PackagePath": "staticwebassets\\downloads\\010_Bartender.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\011_Happiness is a butterfly.mp3",
+      "PackagePath": "staticwebassets\\downloads\\011_Happiness is a butterfly.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\downloads\\012_hope is a dangerous thing for a woman like me to have - but I have it.mp3",
+      "PackagePath": "staticwebassets\\downloads\\012_hope is a dangerous thing for a woman like me to have - but I have it.mp3"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\tools\\ffmpeg.exe",
+      "PackagePath": "staticwebassets\\tools\\ffmpeg.exe"
+    },
+    {
+      "Id": "C:\\Users\\ozkan.kizil\\Downloads\\YtDownloader (4)\\wwwroot\\tools\\yt-dlp.exe",
+      "PackagePath": "staticwebassets\\tools\\yt-dlp.exe"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.YtDownloader.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.YtDownloader.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.YtDownloader.props",
+      "PackagePath": "build\\YtDownloader.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.YtDownloader.props",
+      "PackagePath": "buildMultiTargeting\\YtDownloader.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.YtDownloader.props",
+      "PackagePath": "buildTransitive\\YtDownloader.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
